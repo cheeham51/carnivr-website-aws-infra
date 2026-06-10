@@ -19,7 +19,7 @@ variable "github_frontend_org" {
 variable "github_frontend_repo" {
   description = "GitHub repository name for the frontend app"
   type        = string
-  default     = "carnivr-website"
+  default     = "carnivr-com"
 }
 
 variable "github_frontend_branch" {
