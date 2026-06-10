@@ -148,6 +148,7 @@ resource "aws_iam_role_policy" "github_actions" {
           "iam:PutRolePolicy",
           "iam:DeleteRolePolicy",
           "iam:ListAttachedRolePolicies",
+          "iam:UpdateAssumeRolePolicy",
           "iam:TagRole",
           "iam:UntagRole",
         ]
