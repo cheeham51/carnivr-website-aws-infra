@@ -215,6 +215,22 @@ resource "aws_iam_role_policy" "frontend_deploy" {
         ]
       },
       {
+        Sid    = "ReadBlogArticles"
+        Effect = "Allow"
+        Action = ["s3:GetObject"]
+        Resource = [
+          "${aws_s3_bucket.blog_articles.arn}/*",
+        ]
+      },
+      {
+        Sid    = "ListBlogArticles"
+        Effect = "Allow"
+        Action = ["s3:ListBucket"]
+        Resource = [
+          aws_s3_bucket.blog_articles.arn,
+        ]
+      },
+      {
         Sid      = "CloudFrontInvalidation"
         Effect   = "Allow"
         Action   = ["cloudfront:CreateInvalidation"]
